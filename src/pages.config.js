@@ -56,6 +56,11 @@ import CoTravellers from './pages/CoTravellers';
 import Vendors from './pages/Vendors';
 import Alerts from './pages/Alerts';
 import Events from './pages/Events';
+import Health from './pages/Health';
+import Food from './pages/Food';
+import Help from './pages/Help';
+import Map from './pages/Map';
+import VoiceAssistant from './pages/VoiceAssistant';
 
 
 export const PAGES = {
@@ -68,6 +73,11 @@ export const PAGES = {
     "Vendors": Vendors,
     "Alerts": Alerts,
     "Events": Events,
+    "Health": Health,
+    "Food": Food,
+    "Help": Help,
+    "Map": Map,
+    "VoiceAssistant": VoiceAssistant,
 }
 
 export const pagesConfig = {
