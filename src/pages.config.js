@@ -48,10 +48,16 @@
  * The mainPage value must match a key in the PAGES object exactly.
  */
 import Home from './pages/Home';
+import Registration from './pages/Registration';
+import Travel from './pages/Travel';
+import HolyDip from './pages/HolyDip';
 
 
 export const PAGES = {
     "Home": Home,
+    "Registration": Registration,
+    "Travel": Travel,
+    "HolyDip": HolyDip,
 }
 
 export const pagesConfig = {
