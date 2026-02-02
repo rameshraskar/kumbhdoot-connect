@@ -51,6 +51,11 @@ import Home from './pages/Home';
 import Registration from './pages/Registration';
 import Travel from './pages/Travel';
 import HolyDip from './pages/HolyDip';
+import Housing from './pages/Housing';
+import CoTravellers from './pages/CoTravellers';
+import Vendors from './pages/Vendors';
+import Alerts from './pages/Alerts';
+import Events from './pages/Events';
 
 
 export const PAGES = {
@@ -58,6 +63,11 @@ export const PAGES = {
     "Registration": Registration,
     "Travel": Travel,
     "HolyDip": HolyDip,
+    "Housing": Housing,
+    "CoTravellers": CoTravellers,
+    "Vendors": Vendors,
+    "Alerts": Alerts,
+    "Events": Events,
 }
 
 export const pagesConfig = {
