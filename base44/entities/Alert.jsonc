@@ -1,0 +1,74 @@
+{
+  "name": "Alert",
+  "type": "object",
+  "properties": {
+    "alert_type": {
+      "type": "string",
+      "enum": [
+        "path_closure",
+        "health_advisory",
+        "weather",
+        "crowd_density",
+        "water_quality",
+        "emergency",
+        "event",
+        "general"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "message_hindi": {
+      "type": "string"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "info",
+        "warning",
+        "critical"
+      ]
+    },
+    "affected_sectors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "valid_from": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "valid_until": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "action_required": {
+      "type": "string"
+    },
+    "alternative_route": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "police",
+        "health_authority",
+        "kumbh_authority",
+        "weather_service",
+        "crowd_management"
+      ]
+    },
+    "is_active": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "alert_type",
+    "title",
+    "message"
+  ]
+}

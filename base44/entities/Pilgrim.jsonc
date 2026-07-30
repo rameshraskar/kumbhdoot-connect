@@ -1,0 +1,133 @@
+{
+  "name": "Pilgrim",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "Pilgrim's full name"
+    },
+    "age": {
+      "type": "number"
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "male",
+        "female",
+        "other"
+      ]
+    },
+    "origin_city": {
+      "type": "string"
+    },
+    "origin_state": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "aadhaar_hash": {
+      "type": "string",
+      "description": "Hashed Aadhaar for verification"
+    },
+    "health_profile": {
+      "type": "object",
+      "properties": {
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mobility_level": {
+          "type": "string",
+          "enum": [
+            "full",
+            "limited",
+            "wheelchair"
+          ]
+        },
+        "dietary_restrictions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "travel_dates": {
+      "type": "object",
+      "properties": {
+        "departure": {
+          "type": "string",
+          "format": "date"
+        },
+        "return": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "kumbh_registration_id": {
+      "type": "string",
+      "description": "Digital visa ID"
+    },
+    "registration_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "approved",
+        "active",
+        "completed"
+      ]
+    },
+    "current_location": {
+      "type": "object",
+      "properties": {
+        "lat": {
+          "type": "number"
+        },
+        "lng": {
+          "type": "number"
+        },
+        "sector": {
+          "type": "string"
+        },
+        "last_updated": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "preferred_language": {
+      "type": "string",
+      "enum": [
+        "hindi",
+        "bhojpuri",
+        "marathi",
+        "english"
+      ]
+    },
+    "emergency_contacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "full_name",
+    "origin_state"
+  ]
+}

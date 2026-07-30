@@ -1,0 +1,73 @@
+{
+  "name": "CoTravellerGroup",
+  "type": "object",
+  "properties": {
+    "group_name": {
+      "type": "string"
+    },
+    "origin_city": {
+      "type": "string"
+    },
+    "travel_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "leader_pilgrim_id": {
+      "type": "string"
+    },
+    "members": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "pilgrim_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "verified": {
+            "type": "boolean"
+          },
+          "trust_score": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "max_members": {
+      "type": "number"
+    },
+    "preferences": {
+      "type": "object",
+      "properties": {
+        "women_only": {
+          "type": "boolean"
+        },
+        "senior_friendly": {
+          "type": "boolean"
+        },
+        "language": {
+          "type": "string"
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "forming",
+        "active",
+        "travelling",
+        "dissolved"
+      ]
+    },
+    "chat_enabled": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "group_name",
+    "origin_city",
+    "travel_date"
+  ]
+}

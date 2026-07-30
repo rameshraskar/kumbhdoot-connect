@@ -1,0 +1,79 @@
+{
+  "name": "Housing",
+  "type": "object",
+  "properties": {
+    "pilgrim_id": {
+      "type": "string"
+    },
+    "accommodation_type": {
+      "type": "string",
+      "enum": [
+        "homestay",
+        "state_camp",
+        "dharamshala",
+        "hotel"
+      ]
+    },
+    "host_name": {
+      "type": "string"
+    },
+    "host_phone": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "sector": {
+      "type": "string"
+    },
+    "distance_to_ghat_km": {
+      "type": "number"
+    },
+    "check_in_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "check_out_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "amenities": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "food_included": {
+      "type": "boolean"
+    },
+    "dietary_options": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "price_per_night": {
+      "type": "number"
+    },
+    "total_price": {
+      "type": "number"
+    },
+    "booking_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "confirmed",
+        "checked_in",
+        "completed",
+        "cancelled"
+      ]
+    },
+    "pickup_point": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "pilgrim_id",
+    "accommodation_type"
+  ]
+}

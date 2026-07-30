@@ -1,0 +1,71 @@
+{
+  "name": "VendorListing",
+  "type": "object",
+  "properties": {
+    "vendor_name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "medicine",
+        "food",
+        "puja_items",
+        "clothing",
+        "mobile_charging",
+        "water",
+        "first_aid",
+        "other"
+      ]
+    },
+    "items_available": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sector": {
+      "type": "string"
+    },
+    "location_description": {
+      "type": "string"
+    },
+    "location_coords": {
+      "type": "object",
+      "properties": {
+        "lat": {
+          "type": "number"
+        },
+        "lng": {
+          "type": "number"
+        }
+      }
+    },
+    "operating_hours": {
+      "type": "string"
+    },
+    "upi_id": {
+      "type": "string"
+    },
+    "languages_spoken": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_active": {
+      "type": "boolean"
+    },
+    "special_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "vendor_name",
+    "category",
+    "sector"
+  ]
+}

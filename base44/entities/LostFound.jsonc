@@ -1,0 +1,61 @@
+{
+  "name": "LostFound",
+  "type": "object",
+  "properties": {
+    "report_type": {
+      "type": "string",
+      "enum": [
+        "lost_person",
+        "found_person",
+        "lost_item",
+        "found_item"
+      ]
+    },
+    "reporter_pilgrim_id": {
+      "type": "string"
+    },
+    "person_name": {
+      "type": "string"
+    },
+    "person_age": {
+      "type": "number"
+    },
+    "person_description": {
+      "type": "string"
+    },
+    "person_photo_url": {
+      "type": "string"
+    },
+    "item_description": {
+      "type": "string"
+    },
+    "last_seen_location": {
+      "type": "string"
+    },
+    "last_seen_sector": {
+      "type": "string"
+    },
+    "last_seen_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "contact_phone": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "found",
+        "resolved",
+        "closed"
+      ]
+    },
+    "resolution_notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "report_type"
+  ]
+}

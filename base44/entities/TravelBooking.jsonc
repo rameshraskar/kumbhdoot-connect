@@ -1,0 +1,90 @@
+{
+  "name": "TravelBooking",
+  "type": "object",
+  "properties": {
+    "pilgrim_id": {
+      "type": "string"
+    },
+    "journey_type": {
+      "type": "string",
+      "enum": [
+        "outbound",
+        "return"
+      ]
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "train",
+        "bus",
+        "flight"
+      ]
+    },
+    "origin": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "departure_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "departure_time": {
+      "type": "string"
+    },
+    "arrival_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "arrival_time": {
+      "type": "string"
+    },
+    "train_number": {
+      "type": "string"
+    },
+    "train_name": {
+      "type": "string"
+    },
+    "coach": {
+      "type": "string"
+    },
+    "berth": {
+      "type": "string"
+    },
+    "berth_preference": {
+      "type": "string",
+      "enum": [
+        "lower",
+        "middle",
+        "upper",
+        "side_lower",
+        "side_upper"
+      ]
+    },
+    "pnr": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "searching",
+        "waitlisted",
+        "confirmed",
+        "cancelled"
+      ]
+    },
+    "fare": {
+      "type": "number"
+    },
+    "agent_notes": {
+      "type": "string",
+      "description": "AI agent negotiation status"
+    }
+  },
+  "required": [
+    "pilgrim_id",
+    "origin",
+    "destination"
+  ]
+}

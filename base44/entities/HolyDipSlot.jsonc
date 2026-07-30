@@ -1,0 +1,51 @@
+{
+  "name": "HolyDipSlot",
+  "type": "object",
+  "properties": {
+    "pilgrim_id": {
+      "type": "string"
+    },
+    "slot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "slot_time_start": {
+      "type": "string"
+    },
+    "slot_time_end": {
+      "type": "string"
+    },
+    "ghat_name": {
+      "type": "string"
+    },
+    "sector_gate": {
+      "type": "string"
+    },
+    "slot_code": {
+      "type": "string",
+      "description": "Unique code for color-sync validation"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "scheduled",
+        "checked_in",
+        "completed",
+        "missed",
+        "rescheduled"
+      ]
+    },
+    "special_assistance": {
+      "type": "boolean"
+    },
+    "group_id": {
+      "type": "string",
+      "description": "If part of a group dip"
+    }
+  },
+  "required": [
+    "pilgrim_id",
+    "slot_date",
+    "ghat_name"
+  ]
+}
